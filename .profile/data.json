@@ -1,8 +1,8 @@
 {
-  "stars": 186,
-  "contributions": 2319,
+  "stars": 189,
+  "contributions": 2320,
   "repos": 32,
-  "followers": 16,
+  "followers": 17,
   "languages": [
     [
       "Go",
@@ -34,43 +34,6 @@
     ]
   ],
   "days": [
-    [
-      {
-        "c": 0,
-        "day": 8,
-        "today": false
-      },
-      {
-        "c": 0,
-        "day": 9,
-        "today": false
-      },
-      {
-        "c": 15,
-        "day": 10,
-        "today": false
-      },
-      {
-        "c": 4,
-        "day": 11,
-        "today": false
-      },
-      {
-        "c": 8,
-        "day": 12,
-        "today": false
-      },
-      {
-        "c": 38,
-        "day": 13,
-        "today": false
-      },
-      {
-        "c": 0,
-        "day": 14,
-        "today": false
-      }
-    ],
     [
       {
         "c": 0,
@@ -140,10 +103,23 @@
         "today": false
       },
       {
-        "c": 10,
+        "c": 11,
         "day": 28,
-        "today": true
+        "today": false
       }
+    ],
+    [
+      {
+        "c": 0,
+        "day": 29,
+        "today": true
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ],
   "streak": {
@@ -156,7 +132,7 @@
       "url": "https://github.com/Miroshka000/mikan",
       "text": "🍊 A fast, beautiful VPN panel on the Citrus core — one command to install, nothing to babysit.",
       "fork": false,
-      "stars": 167,
+      "stars": 170,
       "language": "Go",
       "topics": [
         "anytls",
@@ -215,7 +191,7 @@
       "url": "https://github.com/Miroshka000/mikan",
       "text": "🍊 A fast, beautiful VPN panel on the Citrus core — one command to install, nothing to babysit.",
       "fork": false,
-      "stars": 167,
+      "stars": 170,
       "language": "Go",
       "topics": [
         "anytls",
