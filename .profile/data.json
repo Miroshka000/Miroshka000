@@ -1,7 +1,7 @@
 {
   "stars": 193,
-  "contributions": 2334,
-  "repos": 32,
+  "contributions": 2353,
+  "repos": 33,
   "followers": 17,
   "languages": [
     [
@@ -120,18 +120,22 @@
         "today": false
       },
       {
-        "c": 1,
+        "c": 2,
         "day": 1,
+        "today": false
+      },
+      {
+        "c": 18,
+        "day": 2,
         "today": true
       },
-      null,
       null,
       null,
       null
     ]
   ],
   "streak": {
-    "current": 8,
+    "current": 9,
     "longest": 22
   },
   "pins": [
@@ -338,6 +342,15 @@
       "text": "",
       "fork": true,
       "stars": 1,
+      "language": "Java",
+      "topics": []
+    },
+    {
+      "name": "XRay-Mod",
+      "url": "https://github.com/Miroshka000/XRay-Mod",
+      "text": "Neoforge based XRay mod designed to aid players who don't like the ore searching process.",
+      "fork": true,
+      "stars": 0,
       "language": "Java",
       "topics": []
     },
