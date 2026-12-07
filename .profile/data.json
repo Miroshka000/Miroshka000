@@ -1,6 +1,6 @@
 {
   "stars": 198,
-  "contributions": 2382,
+  "contributions": 2381,
   "repos": 33,
   "followers": 19,
   "languages": [
@@ -112,9 +112,13 @@
       {
         "c": 15,
         "day": 6,
+        "today": false
+      },
+      {
+        "c": 0,
+        "day": 7,
         "today": true
       },
-      null,
       null,
       null,
       null,
