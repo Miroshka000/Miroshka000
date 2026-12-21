@@ -1,7 +1,7 @@
 {
   "stars": 204,
-  "contributions": 3285,
-  "repos": 34,
+  "contributions": 3286,
+  "repos": 33,
   "followers": 22,
   "languages": [
     [
@@ -18,7 +18,7 @@
     ],
     [
       "Rust",
-      1406088
+      1197060
     ],
     [
       "Java",
@@ -115,7 +115,7 @@
         "today": false
       },
       {
-        "c": 0,
+        "c": 1,
         "day": 21,
         "today": true
       },
@@ -127,7 +127,7 @@
     ]
   ],
   "streak": {
-    "current": 16,
+    "current": 17,
     "longest": 22
   },
   "pins": [
@@ -335,15 +335,6 @@
       "fork": true,
       "stars": 1,
       "language": "Java",
-      "topics": []
-    },
-    {
-      "name": "moorline",
-      "url": "https://github.com/Miroshka000/moorline",
-      "text": "",
-      "fork": false,
-      "stars": 0,
-      "language": "Rust",
       "topics": []
     },
     {
