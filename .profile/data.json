@@ -1,5 +1,5 @@
 {
-  "stars": 206,
+  "stars": 208,
   "contributions": 3444,
   "repos": 34,
   "followers": 22,
@@ -188,7 +188,7 @@
       "url": "https://github.com/Miroshka000/moorline",
       "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
       "fork": false,
-      "stars": 2,
+      "stars": 4,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -222,6 +222,25 @@
         "vless-grpc",
         "vless-reality",
         "vless-reality-vision"
+      ]
+    },
+    {
+      "name": "moorline",
+      "url": "https://github.com/Miroshka000/moorline",
+      "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
+      "fork": false,
+      "stars": 4,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "gpui",
+        "mcp",
+        "rust",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal"
       ]
     },
     {
@@ -261,25 +280,6 @@
       "topics": [
         "allaymc-plugin",
         "nukkit-plugin"
-      ]
-    },
-    {
-      "name": "moorline",
-      "url": "https://github.com/Miroshka000/moorline",
-      "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
-      "fork": false,
-      "stars": 2,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "claude",
-        "gpui",
-        "mcp",
-        "rust",
-        "sftp",
-        "ssh",
-        "ssh-client",
-        "terminal"
       ]
     },
     {
