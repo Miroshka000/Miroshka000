@@ -1,12 +1,16 @@
 {
-  "stars": 204,
-  "contributions": 3286,
-  "repos": 33,
+  "stars": 206,
+  "contributions": 3444,
+  "repos": 34,
   "followers": 22,
   "languages": [
     [
       "Go",
       10229192
+    ],
+    [
+      "Rust",
+      5808646
     ],
     [
       "TypeScript",
@@ -15,10 +19,6 @@
     [
       "MDX",
       1457923
-    ],
-    [
-      "Rust",
-      1197060
     ],
     [
       "Java",
@@ -110,16 +110,20 @@
     ],
     [
       {
-        "c": 19,
+        "c": 47,
         "day": 20,
         "today": false
       },
       {
-        "c": 1,
+        "c": 122,
         "day": 21,
+        "today": false
+      },
+      {
+        "c": 9,
+        "day": 22,
         "today": true
       },
-      null,
       null,
       null,
       null,
@@ -127,7 +131,7 @@
     ]
   ],
   "streak": {
-    "current": 17,
+    "current": 18,
     "longest": 22
   },
   "pins": [
@@ -166,15 +170,6 @@
       ]
     },
     {
-      "name": "marketplace",
-      "url": "https://github.com/getmikan/marketplace",
-      "text": "",
-      "fork": false,
-      "stars": 0,
-      "language": "Go",
-      "topics": []
-    },
-    {
       "name": "Citrus",
       "url": "https://github.com/getmikan/Citrus",
       "text": "Cross-platform proxy core for Mikan with TUN, encrypted DNS, and rule-based routing.",
@@ -186,6 +181,25 @@
         "citrus-core",
         "mikan",
         "mikan-panel"
+      ]
+    },
+    {
+      "name": "moorline",
+      "url": "https://github.com/Miroshka000/moorline",
+      "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
+      "fork": false,
+      "stars": 2,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "gpui",
+        "mcp",
+        "rust",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal"
       ]
     }
   ],
@@ -247,6 +261,25 @@
       "topics": [
         "allaymc-plugin",
         "nukkit-plugin"
+      ]
+    },
+    {
+      "name": "moorline",
+      "url": "https://github.com/Miroshka000/moorline",
+      "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
+      "fork": false,
+      "stars": 2,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "gpui",
+        "mcp",
+        "rust",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal"
       ]
     },
     {
