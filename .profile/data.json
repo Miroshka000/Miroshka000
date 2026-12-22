@@ -1,6 +1,6 @@
 {
-  "stars": 208,
-  "contributions": 3444,
+  "stars": 209,
+  "contributions": 3445,
   "repos": 34,
   "followers": 22,
   "languages": [
@@ -10,7 +10,7 @@
     ],
     [
       "Rust",
-      5808646
+      5809913
     ],
     [
       "TypeScript",
@@ -120,7 +120,7 @@
         "today": false
       },
       {
-        "c": 9,
+        "c": 10,
         "day": 22,
         "today": true
       },
@@ -188,7 +188,7 @@
       "url": "https://github.com/Miroshka000/moorline",
       "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
       "fork": false,
-      "stars": 4,
+      "stars": 5,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -229,7 +229,7 @@
       "url": "https://github.com/Miroshka000/moorline",
       "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
       "fork": false,
-      "stars": 4,
+      "stars": 5,
       "language": "Rust",
       "topics": [
         "ai-agents",
