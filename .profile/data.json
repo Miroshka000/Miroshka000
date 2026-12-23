@@ -1,6 +1,6 @@
 {
-  "stars": 209,
-  "contributions": 3468,
+  "stars": 210,
+  "contributions": 3477,
   "repos": 34,
   "followers": 22,
   "languages": [
@@ -125,7 +125,7 @@
         "today": false
       },
       {
-        "c": 5,
+        "c": 14,
         "day": 23,
         "today": true
       },
@@ -178,7 +178,7 @@
       "url": "https://github.com/getmikan/Citrus",
       "text": "Cross-platform proxy core for Mikan with TUN, encrypted DNS, and rule-based routing.",
       "fork": true,
-      "stars": 6,
+      "stars": 7,
       "language": "Go",
       "topics": [
         "citrus",
@@ -192,7 +192,7 @@
       "url": "https://github.com/Miroshka000/moorline",
       "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
       "fork": false,
-      "stars": 5,
+      "stars": 6,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -233,7 +233,7 @@
       "url": "https://github.com/Miroshka000/moorline",
       "text": "SSH and SFTP client for you and your AI agents, with you on the approvals. Native, in Rust.",
       "fork": false,
-      "stars": 5,
+      "stars": 6,
       "language": "Rust",
       "topics": [
         "ai-agents",
