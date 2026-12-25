@@ -132,9 +132,13 @@
       {
         "c": 110,
         "day": 24,
+        "today": false
+      },
+      {
+        "c": 0,
+        "day": 25,
         "today": true
       },
-      null,
       null
     ]
   ],
