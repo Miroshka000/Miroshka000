@@ -137,9 +137,13 @@
       {
         "c": 13,
         "day": 25,
-        "today": true
+        "today": false
       },
-      null
+      {
+        "c": 0,
+        "day": 26,
+        "today": true
+      }
     ]
   ],
   "streak": {
