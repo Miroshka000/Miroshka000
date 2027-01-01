@@ -168,12 +168,12 @@
       ]
     },
     {
-      "name": "MikanApp",
-      "url": "https://github.com/getmikan/MikanApp",
-      "text": "A rule-based tunnel for Android.",
+      "name": "Citrus",
+      "url": "https://github.com/getmikan/Citrus",
+      "text": "Cross-platform proxy core for Mikan with TUN, encrypted DNS, and rule-based routing.",
       "fork": true,
       "stars": 7,
-      "language": "Kotlin",
+      "language": "Go",
       "topics": [
         "citrus",
         "citrus-core",
@@ -182,12 +182,12 @@
       ]
     },
     {
-      "name": "Citrus",
-      "url": "https://github.com/getmikan/Citrus",
-      "text": "Cross-platform proxy core for Mikan with TUN, encrypted DNS, and rule-based routing.",
+      "name": "MikanApp",
+      "url": "https://github.com/getmikan/MikanApp",
+      "text": "A rule-based tunnel for Android.",
       "fork": true,
       "stars": 7,
-      "language": "Go",
+      "language": "Kotlin",
       "topics": [
         "citrus",
         "citrus-core",
